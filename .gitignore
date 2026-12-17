@@ -1,0 +1,9 @@
+# Sua sessão Xiaomi: NUNCA versionar
+cookie.txt
+*.cookie
+.venv/
+logs/
+STATUS.txt
+__pycache__/
+*.pyc
+*.bak*
